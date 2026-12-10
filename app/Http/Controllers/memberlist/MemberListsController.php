@@ -249,15 +249,17 @@ class MemberListsController extends Controller
     public function destroy(Memberlist $memberlist)
     {
         // check if has verified members
-        if ($memberlist->team->members()->whereHas('verify_members')->exists()) {
+        if ($memberlist->team && $memberlist->team->members()->whereHas('verify_members')->exists()) {
             return errorHandler('Member list is attached to team: ' . $memberlist->team->name);
         }
 
         try {
             DB::beginTransaction();
-
-            $memberlist->team->members()->delete();
-            $memberlist->team()->delete();
+ 
+            if ($memberlist->team) {
+                $memberlist->team->members()->delete();
+                $memberlist->team()->delete();                
+            }
 
             $memberlist->items()->delete();
             $memberlist->delete();

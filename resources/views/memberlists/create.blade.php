@@ -1,6 +1,5 @@
 @extends('layouts.core')
-
-@section('title', 'Create | Family Member List')
+@section('title', 'Create | DF Member-list')
     
 @section('content')
     @include('memberlists.partials.header')

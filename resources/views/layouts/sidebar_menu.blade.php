@@ -62,7 +62,7 @@
       <!-- teams -->
       <li class="nav-item">
         <a class="nav-link collapsed" href="{{ route('teams.index') }}">
-          <i class="bi bi-people"></i><span>Teams</span>
+          <i class="bi bi-people"></i><span>Team Composition</span>
         </a>
       </li>
       
@@ -172,7 +172,7 @@
       <!-- teams -->
       <li class="nav-item">
         <a class="nav-link collapsed" href="{{ route('teams.index') }}">
-          <i class="bi bi-people"></i><span>Teams</span>
+          <i class="bi bi-people"></i><span>Team Composition</span>
         </a>
       </li>
       <!-- metric input -->

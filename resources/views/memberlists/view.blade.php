@@ -1,5 +1,5 @@
 @extends('layouts.core')
-@section('title', 'View | Member-list Management')
+@section('title', 'View | DF Member-list Management')
     
 @section('content')
     @include('memberlists.partials.header')
