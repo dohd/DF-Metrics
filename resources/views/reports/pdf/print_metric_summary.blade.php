@@ -88,9 +88,9 @@
                 <thead>
                     <tr class="heading">
                         <th>#</th>
-                        <th>Team</th>
+                        <th>DF</th>
                         <th>Date</th>
-                        <th>Team Att.</th>
+                        <th>DF Att.</th>
                         <th>Guest Att.</th>
                         <th>Total Att.</th>
                         <th>Memo</th>
@@ -116,7 +116,7 @@
                 <thead>
                     <tr class="heading">
                         <th>#</th>
-                        <th>Team</th>
+                        <th>DF</th>
                         <th>Date</th>
                         <th>Amount</th>
                         <th>Memo</th>
@@ -139,7 +139,7 @@
                 <thead>
                     <tr class="heading">
                         <th>#</th>
-                        <th>Team</th>
+                        <th>DF</th>
                         <th>Date</th>
                         @php 
                             $label = '';
@@ -191,7 +191,7 @@
                 <thead>
                     <tr class="heading">
                         <th>#</th>
-                        <th>Team</th>
+                        <th>DF</th>
                         <th>Date</th>
                         <th>No. Missions</th>
                         <th>Pledged Amount</th>

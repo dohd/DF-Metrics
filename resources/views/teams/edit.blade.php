@@ -1,11 +1,11 @@
 @extends('layouts.core')
-@section('title', 'Edit | Team Management')
+@section('title', 'Edit | DF Management')
     
 @section('content')
     @include('teams.header')
     <div class="card">
         <div class="card-body">
-            <h5 class="card-title">Edit Team</h5>
+            <h5 class="card-title">Edit DF</h5>
             <div class="card-content p-2">
                 {{ 
                     Form::model($team, [

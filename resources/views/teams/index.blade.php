@@ -1,5 +1,5 @@
 @extends('layouts.core')
-@section('title', 'Team Management')
+@section('title', 'DF Management')
     
 @section('content')
     @include('teams.header')
@@ -19,7 +19,7 @@
                           <tr>
                             <th>#No.</th>
                             <th>#Serial</th>
-                            <th>Team Label</th>
+                            <th>DF Label</th>
                             <th>Local Size</th>
                             <th>Diasp. Size</th>
                             <th>New Size</th>

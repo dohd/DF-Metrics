@@ -1,9 +1,9 @@
 <div class="card mb-3">
     <div class="card-body">
-        <h5 class="card-title">Monthly Team Scores <input type="button" value="Reset" class="btn btn-outline-danger float-end" id="reset"></h5>
+        <h5 class="card-title">Monthly DF Scores <input type="button" value="Reset" class="btn btn-outline-danger float-end" id="reset"></h5>
         <div class="card-content p-2">
             <div class="row mb-3">
-                <label for="programme" class="col-md-2">Team Program</label>
+                <label for="programme" class="col-md-2">DF Program</label>
                 <div class="col-md-7 col-12">
                     <select id="programme" class="form-control select2" data-placeholder="Choose Program" required>
                         <option value=""></option>
@@ -30,8 +30,8 @@
                     <thead>
                         <tr>
                             <th>No.</th>
-                            <th>Team Name</th>
-                            <th>Team Count</th>
+                            <th>DF Name</th>
+                            <th>DF Count</th>
                             <th>Points</th>
                             <th>Total</th>
                         </tr>

@@ -3,9 +3,9 @@
         <thead>
             <tr>
                 <th>No.</th>
-                <th>Team Name</th>
-                <th>Team Size</th>
-                <th>Total Team Att.</th>
+                <th>DF Name</th>
+                <th>DF Size</th>
+                <th>Total DF Att.</th>
                 @if ($input['programme_include_choir'])
                     <th>Total Average Att.</th>
                 @else
@@ -57,7 +57,7 @@
         <thead>
             <tr>
                 <th>No.</th>
-                <th>Team Name</th>
+                <th>DF Name</th>
                 <th>Overall Target</th>
                 <th>Accrued Amount</th>
                 <th>Points</th>
@@ -94,7 +94,7 @@
         <thead>
             <tr>
                 <th>No.</th>
-                <th>Team Name</th>
+                <th>DF Name</th>
                 <th>Leader Attendance</th>
                 <th>No. of Meetings</th>
                 <th>Points</th>
@@ -126,7 +126,7 @@
         <thead>
             <tr>
                 <th>No.</th>
-                <th>Team Name</th>
+                <th>DF Name</th>
                 <th>No. of Meetings</th>
                 <th>Points</th>
             </tr>
@@ -155,7 +155,7 @@
         <thead>
             <tr>
                 <th>No.</th>
-                <th>Team Name</th>
+                <th>DF Name</th>
                 <th>No. of Activities</th>
                 <th>Points</th>
                 <th>Extra Points</th>
@@ -189,7 +189,7 @@
         <thead>
             <tr>
                 <th>No.</th>
-                <th>Team Name</th>
+                <th>DF Name</th>
                 <th>No. of Meetings</th>
                 <th>Points</th>
             </tr>
@@ -218,7 +218,7 @@
         <thead>
             <tr>
                 <th>No.</th>
-                <th>Team Name</th>
+                <th>DF Name</th>
                 <th>No. of Recruits</th>
                 <th>Points</th>
             </tr>
@@ -247,7 +247,7 @@
         <thead>
             <tr>
                 <th>No.</th>
-                <th>Team Name</th>
+                <th>DF Name</th>
                 <th>No. of Initiatives</th>
                 <th>Points</th>
             </tr>
@@ -276,7 +276,7 @@
         <thead>
             <tr>
                 <th>No.</th>
-                <th>Team Name</th>
+                <th>DF Name</th>
                 <th>No. of Missions</th>
                 <th>Pledged Amount</th>
                 <th>Points</th>
@@ -307,7 +307,7 @@
         <thead>
             <tr>
                 <th>No.</th>
-                <th>Team Name</th>
+                <th>DF Name</th>
                 <th>No. of Choir Members</th>
                 <th>Points</th>
             </tr>
@@ -336,7 +336,7 @@
         <thead>
             <tr>
                 <th>No.</th>
-                <th>Team Name</th>
+                <th>DF Name</th>
                 <th>No. of Other Activities</th>
                 <th>Points</th>
             </tr>
@@ -365,7 +365,7 @@
     <thead>
         <tr>
             <th>No.</th>
-            <th>Team Name</th>
+            <th>DF Name</th>
             <th>Points</th>
             <th>Total</th>
         </tr>

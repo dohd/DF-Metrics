@@ -1,6 +1,6 @@
 {{-- ======== BASIC TEAM DETAILS ========= --}}
 <div class="row mb-4">
-    <label for="name" class="col-md-1">Team Name</label>
+    <label for="name" class="col-md-1">DF Name</label>
     <div class="col-md-4 col-12">
         {{ Form::text('name', null, ['class' => 'form-control', 'required' => 'required', 'readonly' => 'readonly']) }}
         <div class="form-check mt-1">

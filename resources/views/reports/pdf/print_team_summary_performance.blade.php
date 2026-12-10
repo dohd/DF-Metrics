@@ -85,7 +85,7 @@
         <table class="items items-table" cellpadding=8 width="100%">
             <thead>
                 <tr class="heading">
-                    <th>Team</th>
+                    <th>DF</th>
                     @foreach ($meta['programmes'] as $item)
                         <th>{{ $item->name }}</th>
                     @endforeach

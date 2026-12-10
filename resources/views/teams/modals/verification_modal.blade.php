@@ -2,7 +2,7 @@
   <div class="modal-dialog modal-lg">
     <div class="modal-content">
       <div class="modal-header">
-        <h1 class="modal-title fs-5" id="verifxnModalLabel">Verify Team Composition</h1>
+        <h1 class="modal-title fs-5" id="verifxnModalLabel">Verify DF Composition</h1>
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       {{ Form::open(['route' => 'verify_teams', 'id' => 'verifxForm']) }}
@@ -43,7 +43,7 @@
             <table id="teamSizeTbl" class="table table-bordered table-sm">
               <thead>
                   <tr>
-                      <th>Team Name</th>
+                      <th>DF Name</th>
                       <th>As Of Date</th>
                       <th>Local</th>
                       <th>Diaspora</th>

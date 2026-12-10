@@ -47,7 +47,7 @@
 <!-- team bonding -->
 <div class="card mb-3 team_bonding">
     <div class="card-body mb-0 pb-0">
-        <h5 class="card-title">Team Bonding Scale</h5>
+        <h5 class="card-title">DF Bonding Scale</h5>
         <div class="card-content p-2">
             <div class="row mb-3">
                 <label for="meeting_no" class="col-md-2">No. of activities</label>

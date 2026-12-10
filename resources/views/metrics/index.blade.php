@@ -35,7 +35,7 @@
                         </select>   
                     </div>
                     <div class="col-md-3 col-12 mb-1">
-                        <select id="team" class="form-control select2" data-placeholder="Choose Team">
+                        <select id="team" class="form-control select2" data-placeholder="Choose DF">
                             <option value=""></option>
                             @foreach ($teams as $row)
                                 <option value="{{ $row->id }}">
@@ -77,7 +77,7 @@
                                 <th>Date</th>
                                 <th>Program</th>
                                 <th>Metric Type</th>
-                                <th>Team</th>
+                                <th>DF</th>
                                 <th>Appr. Status</th>
                                 <th>Score Status</th>
                                 <th>Action</th>

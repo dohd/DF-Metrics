@@ -91,7 +91,7 @@
             <thead>
                 <tr class="heading">
                     <th>#</th>
-                    <th>Team</th> 
+                    <th>DF</th> 
                     @foreach ($meta['age_groups'] as $row)
                         <th>{{ $row->bracket }}</th>
                     @endforeach                   

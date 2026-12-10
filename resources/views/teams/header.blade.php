@@ -1,7 +1,7 @@
 <div class="pagetitle">
   <div class="row">
     <div class="col-6">
-      <h1>Team Management</h1>
+      <h1>DF Management</h1>
     </div>
     <div class="col-6">
       @if (auth()->user()->user_type == 'chair')
@@ -14,7 +14,7 @@
   <nav>
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="{{ route('home') }}">Dashboard</a></li>
-      <li class="breadcrumb-item active"><a href="{{ route('teams.index') }}">Team</a></li>
+      <li class="breadcrumb-item active"><a href="{{ route('teams.index') }}">DF</a></li>
     </ol>
   </nav>
 </div>

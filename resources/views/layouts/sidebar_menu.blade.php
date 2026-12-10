@@ -62,7 +62,7 @@
       <!-- teams -->
       <li class="nav-item">
         <a class="nav-link collapsed" href="{{ route('teams.index') }}">
-          <i class="bi bi-people"></i><span>Team Composition</span>
+          <i class="bi bi-people"></i><span>DF Composition</span>
         </a>
       </li>
       
@@ -77,10 +77,10 @@
           <i class="bi bi-circle"></i><span>Attendance Summary</span>
         </a>
         <a class="nav-link collapsed" href="{{ route('reports.team_member_summary') }}">
-          <i class="bi bi-circle"></i><span>Team Members Summary</span>
+          <i class="bi bi-circle"></i><span>DF Members Summary</span>
         </a>
         <a class="nav-link collapsed" href="{{ route('reports.team_size_summary') }}">
-          <i class="bi bi-circle"></i><span>Team Size Summary</span>
+          <i class="bi bi-circle"></i><span>DF Size Summary</span>
         </a>
         {{-- <a class="nav-link collapsed" href="{{ route('reports.monthly_pledge') }}">
           <i class="bi bi-circle"></i><span>Monthly Pledge Vs Actual</span>
@@ -95,7 +95,7 @@
           <i class="bi bi-circle"></i><span>Performance Summary</span>
         </a>
         <a class="nav-link collapsed" href="{{ route('reports.team_report_card') }}">
-          <i class="bi bi-circle"></i><span>Team Report Card</span>
+          <i class="bi bi-circle"></i><span>DF Report Card</span>
         </a>
       </li>
       
@@ -172,7 +172,7 @@
       <!-- teams -->
       <li class="nav-item">
         <a class="nav-link collapsed" href="{{ route('teams.index') }}">
-          <i class="bi bi-people"></i><span>Team Composition</span>
+          <i class="bi bi-people"></i><span>DF Composition</span>
         </a>
       </li>
       <!-- metric input -->
@@ -192,12 +192,12 @@
           <i class="bi bi-circle"></i><span>Attendance Summary</span>
         </a>
         <a class="nav-link collapsed" href="{{ route('reports.team_member_summary') }}">
-          <i class="bi bi-circle"></i><span>Team Member Summary</span>
+          <i class="bi bi-circle"></i><span>DF Member Summary</span>
         </a>
         <a class="nav-link collapsed" href="{{ route('reports.team_size_summary') }}">
-          <i class="bi bi-circle"></i><span>Team Size Summary</span>
+          <i class="bi bi-circle"></i><span>DF Size Summary</span>
         </a>
-        <!-- Team Captain Performance Summary Access -->
+        <!-- DF Captain Performance Summary Access -->
         @php
           $currMonth = (int) date('m', strtotime(date('Y-m-d')));
           $accessMonth = (int) date('m', strtotime(auth()->user()->company->pfmance_report_start));
@@ -208,7 +208,7 @@
           </a>
         @endif
         <a class="nav-link collapsed" href="{{ route('reports.team_report_card') }}">
-          <i class="bi bi-circle"></i><span>Team Report Card</span>
+          <i class="bi bi-circle"></i><span>DF Report Card</span>
         </a>
       </li>
     @endif

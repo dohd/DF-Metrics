@@ -1,24 +1,24 @@
 @extends('layouts.core')
-@section('title', 'Team Performance')
+@section('title', 'DF Performance')
 
 @section('content')
 <div class="pagetitle">
     <div class="row">
       <div class="col-6">
-        <h1>Team Performance Summary</h1>
+        <h1>DF Performance Summary</h1>
       </div>
     </div>
     <nav>
       <ol class="breadcrumb">
         <li class="breadcrumb-item"><a href="{{ route('home') }}">Dashboard</a></li>
-        <li class="breadcrumb-item active"><a href="{{ route('assign_scores.index') }}">Team Performance Summary</a></li>
+        <li class="breadcrumb-item active"><a href="{{ route('assign_scores.index') }}">DF Performance Summary</a></li>
       </ol>
     </nav>
 </div>
 
 <div class="card mb-3">
     <div class="card-body">
-        <h5 class="card-title mb-0">Team Performance Summary</h5>
+        <h5 class="card-title mb-0">DF Performance Summary</h5>
         <div class="card-content p-2">
             <div class="row">
                 <div class="col-md-12 bg-light pt-3 mb-2">

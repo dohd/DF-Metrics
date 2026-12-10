@@ -61,11 +61,11 @@
             <option value="Attendance">Attendance</option>
             <option value="Leader-Retreat">Leader Retreat</option>
             <option value="Online-Meeting">Online Meeting</option>
-            <option value="Team-Bonding">Team Bonding</option>
+            <option value="Team-Bonding">DF Bonding</option>
             <option value="Summit-Meeting">Summit Meeting</option>
             <option value="Member-Recruitment">Member Recruitment</option>
             <option value="New-Initiative">New Initiative</option>
-            <option value="Team-Mission">Team Mission</option>
+            <option value="Team-Mission">DF Mission</option>
             <option value="Choir-Member">Choir Member</option>
             <option value="Other-Activities">Other Activities</option>
         </select>   

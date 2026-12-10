@@ -101,11 +101,11 @@
         </div>
 
         <div class="row">
-          <!-- Total Scores Per Team -->
+          <!-- Total Scores Per DF -->
           <div class="col-md-6 col-12">
             <div class="card">
               <div class="card-body">
-                <h5 class="card-title">Scores per Team<span></span></h5>
+                <h5 class="card-title">Scores per DF<span></span></h5>
                 <!-- Column Chart -->
                 <div id="totalScoresPerTeam"></div>
                 <script>
@@ -167,7 +167,7 @@
               </div>
             </div>
           </div>
-          <!-- End Scores Per Team -->
+          <!-- End Scores Per DF -->
 
           <!-- Scores Per Program-->
           <div class="col-md-6 col-12">
@@ -246,15 +246,15 @@
               </div>
             </div>
           </div>
-          <!-- End Scores Per Program by Team -->
+          <!-- End Scores Per Program by DF -->
         </div>
 
         <div class="row">
-          <!-- Team Size Per Month -->
+          <!-- DF Size Per Month -->
           <div class="col-md-6 col-12">
             <div class="card">
               <div class="card-body">
-                <h5 class="card-title">Team Composition<span></span></h5>
+                <h5 class="card-title">DF Composition<span></span></h5>
                 <!-- Column Chart -->
                 <div id="teamComposition"></div>
                 <script>
@@ -326,7 +326,7 @@
               </div>
             </div>
           </div>
-          <!-- End Team Size Per Month -->
+          <!-- End DF Size Per Month -->
 
           <!-- Pledge & Mission Distribution -->
           <div class="col-md-6 col-12">

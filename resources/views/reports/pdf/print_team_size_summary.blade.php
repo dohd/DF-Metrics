@@ -86,7 +86,7 @@
             <thead>
                 <tr class="heading">
                     <th>#</th>
-                    <th>Team</th>
+                    <th>DF</th>
                     @foreach ($meta['months'] as $month)
                         <th width="6%">{{ $month }}</th>
                     @endforeach

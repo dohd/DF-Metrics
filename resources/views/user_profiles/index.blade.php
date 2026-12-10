@@ -15,7 +15,7 @@
                             <th>Telephone</th>
                             <th>Email</th>
                             <th>Role</th>
-                            <th>Team</th>
+                            <th>DF</th>
                             <th>Status</th>
                             <th>Action</th>
                           </tr>

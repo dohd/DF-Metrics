@@ -81,12 +81,12 @@
         <p style="margin-top:0; margin-bottom:0; font-size:10pt; text-align:center;">Generated On: {{ date('d-M-Y') }}</p>
         <p style="margin-bottom:0; font-size:10pt;">Between {{ $meta['date_from'] }} And {{ $meta['date_to'] }}</p>
 
-        <!-- Team Monthly Pledge Vs Mission -->
+        <!-- DF Monthly Pledge Vs Mission -->
         <table class="items items-table" cellpadding=8 width="100%">
             <thead>
                 <tr class="heading">
                     <th>#</th>
-                    <th>Team</th>
+                    <th>DF</th>
                     <th>Month</th>
                     @foreach ($meta['programmes'] as $programme)
                         <th>{{ $programme->name }}</th>

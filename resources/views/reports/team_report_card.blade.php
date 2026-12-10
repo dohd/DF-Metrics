@@ -1,30 +1,30 @@
 @extends('layouts.core')
-@section('title', 'Team Report Card')
+@section('title', 'DF Report Card')
 
 @section('content')
 <div class="pagetitle">
     <div class="row">
       <div class="col-6">
-        <h1>Team Report Card</h1>
+        <h1>DF Report Card</h1>
       </div>
     </div>
     <nav>
       <ol class="breadcrumb">
         <li class="breadcrumb-item"><a href="{{ route('home') }}">Dashboard</a></li>
-        <li class="breadcrumb-item active"><a href="{{ route('reports.team_report_card') }}">Team Report Card</a></li>
+        <li class="breadcrumb-item active"><a href="{{ route('reports.team_report_card') }}">DF Report Card</a></li>
       </ol>
     </nav>
 </div>
 
 <div class="card mb-3">
     <div class="card-body">
-        <h5 class="card-title mb-0">Team Report Card</h5>
+        <h5 class="card-title mb-0">DF Report Card</h5>
         <div class="card-content p-2">
             {{ Form::open(['route' => 'reports.team_report_card.post', 'method' => 'POST', 'target' => '_blank']) }}
                 <div class="row mb-3">
-                    <label for="program" class="col-md-2">Team</label>
+                    <label for="program" class="col-md-2">DF</label>
                     <div class="col-md-6 col-12">
-                        <select name="team_id" id="team" class="form-control select2" data-placeholder="Choose Team" required>
+                        <select name="team_id" id="team" class="form-control select2" data-placeholder="Choose DF" required>
                             <option value=""></option>
                             @foreach ($teams as $row)
                                 <option value="{{ $row->id }}">

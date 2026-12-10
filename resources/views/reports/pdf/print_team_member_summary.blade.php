@@ -86,7 +86,7 @@
             <thead>
                 <tr class="heading">
                     <th>#</th>
-                    <th>Team</th>
+                    <th>DF</th>
                     <th>Member Name</th>
                     <th>Member Category</th>
                     <th>Residence</th>

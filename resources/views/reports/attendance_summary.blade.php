@@ -22,9 +22,9 @@
         <div class="card-content p-2">
             {{ Form::open(['route' => 'reports.attendance_summary.post', 'method' => 'POST', 'target' => '_blank']) }}
                 <div class="row mb-3">
-                    <label for="program" class="col-md-2">Team</label>
+                    <label for="program" class="col-md-2">DF</label>
                     <div class="col-md-6 col-12">
-                        <select name="team_id" id="team" class="form-control select2" data-placeholder="Search Team">
+                        <select name="team_id" id="team" class="form-control select2" data-placeholder="Search DF">
                             <option value=""></option>
                             @foreach ($teams as $row)
                                 <option value="{{ $row->id }}">

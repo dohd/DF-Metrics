@@ -1,24 +1,24 @@
 @extends('layouts.core')
-@section('title', 'Team Member Summary')
+@section('title', 'DF Member Summary')
 
 @section('content')
 <div class="pagetitle">
     <div class="row">
       <div class="col-6">
-        <h1>Team Member Summary</h1>
+        <h1>DF Member Summary</h1>
       </div>
     </div>
     <nav>
       <ol class="breadcrumb">
         <li class="breadcrumb-item"><a href="{{ route('home') }}">Dashboard</a></li>
-        <li class="breadcrumb-item active"><a href="{{ route('assign_scores.index') }}">Team Member Summary</a></li>
+        <li class="breadcrumb-item active"><a href="{{ route('assign_scores.index') }}">DF Member Summary</a></li>
       </ol>
     </nav>
 </div>
 
 <div class="card mb-3">
     <div class="card-body">
-        <h5 class="card-title mb-0">Team Member Summary</h5>
+        <h5 class="card-title mb-0">DF Member Summary</h5>
         <div class="card-content p-2">
             {{ Form::open(['route' => 'reports.team_member_summary.post', 'method' => 'POST', 'target' => '_blank']) }}
                 <div class="row mb-3">
@@ -35,9 +35,9 @@
                     </div>
                 </div>
                 <div class="row mb-3">
-                    <label for="program" class="col-md-2">Team</label>
+                    <label for="program" class="col-md-2">DF</label>
                     <div class="col-md-6 col-12">
-                        <select name="team_id" id="team" class="form-control select2" data-placeholder="Search Team">
+                        <select name="team_id" id="team" class="form-control select2" data-placeholder="Search DF">
                             <option value=""></option>
                             @foreach ($teams as $row)
                                 <option value="{{ $row->id }}">

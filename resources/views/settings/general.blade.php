@@ -51,7 +51,7 @@
                         <div class="col-md-12 col-12">
                             <div class="row">
                                 <label for="performance-report-limit" class="col-md-2">
-                                    Team Captains Performance Summary Access From Month
+                                    DF Performance Summary Access From Month
                                 </label>
                                 <div class="col-md-8 col-12">
                                     {{ Form::date('pfmance_report_start', @$company->pfmance_report_start, ['class' => 'form-control']) }}

@@ -23,9 +23,9 @@
     </div>
 </div>
 <div class="row mb-3">
-    <label for="team" class="col-md-2">Team</label>
+    <label for="team" class="col-md-2">DF</label>
     <div class="col-md-8 col-12">
-        <select name="team_id" id="team" class="form-control select2" data-placeholder="Choose Team" required>
+        <select name="team_id" id="team" class="form-control select2" data-placeholder="Choose DF" required>
             <option value=""></option>
             @foreach ($teams as $row)
                 <option value="{{ $row->id }}" {{ $row->id == @$metric->team_id? 'selected' : '' }}>
@@ -38,7 +38,7 @@
 <!-- Attendance metric -->
 <div class="metric d-none" key="Attendance">
     <div class="row mb-3">
-        <label for="team_total" class="col-md-2">No. of Team</label>
+        <label for="team_total" class="col-md-2">No. of DF</label>
         <div class="col-md-8 col-12">
             {{ Form::number('team_total', null, ['class' => 'form-control', 'placeholder' => 'No. of team members', 'autocomplete' => 'false']) }}
         </div>
@@ -76,14 +76,14 @@
 </div>
 <div class="metric d-none" key="Online-Meeting">
     <div class="row mb-3">
-        <label for="team_total" class="col-md-2">No. of Team</label>
+        <label for="team_total" class="col-md-2">No. of DF</label>
         <div class="col-md-8 col-12">
             {{ Form::number('online_meeting_team_total', null, ['class' => 'form-control', 'placeholder' => 'No. of team members', 'autocomplete' => 'false']) }}
         </div>
     </div>
 </div>
 <!-- team bonding metric -->
-<div class="metric d-none" key="Team-Bonding">
+<div class="metric d-none" key="DF-Bonding">
     <div class="row mb-3">
         <label for="activities_total" class="col-md-2">No. of Activities</label>
         <div class="col-md-8 col-12">
@@ -119,7 +119,7 @@
     </div>
 </div>
 <!-- team mission metric -->
-<div class="metric d-none" key="Team-Mission">
+<div class="metric d-none" key="DF-Mission">
     <div class="row mb-3">
         <label for="team_mission" class="col-md-2">No. of Missions</label>
         <div class="col-md-8 col-12">
