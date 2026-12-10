@@ -1,16 +1,16 @@
 @extends('layouts.core')
-@section('title', 'Create | DF Management')
+@section('title', 'Create | DF Composition')
     
 @section('content')
     @include('teams.header')
     <div class="card">
         <div class="card-body">
-            <h5 class="card-title">Create DF</h5>
+            <h5 class="card-title">Create DF Composition</h5>
             <div class="card-content p-2">
-                {{ Form::open(['route' => 'teams.store', 'method' => 'POST', 'class' => 'form']) }}
+                {{ Form::open(['route' => 'dfcompositions.store', 'method' => 'POST', 'class' => 'form']) }}
                     @include('teams.form')
                     <div class="text-center">
-                        <a href="{{ route('teams.index') }}" class="btn btn-secondary">Cancel</a>
+                        <a href="{{ route('dfcompositions.index') }}" class="btn btn-secondary">Cancel</a>
                         {{ Form::submit('Submit', ['class' => 'btn btn-primary']) }}
                     </div>
                 {{ Form::close() }}

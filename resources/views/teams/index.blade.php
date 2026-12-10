@@ -1,5 +1,5 @@
 @extends('layouts.core')
-@section('title', 'DF Management')
+@section('title', 'DF Composition')
     
 @section('content')
     @include('teams.header')
@@ -10,7 +10,7 @@
                     @if (auth()->user()->user_type === 'chair')
                     @endif
                     <span class="badge bg-primary" data-bs-toggle="modal" data-bs-target="#verifxnModal" style="cursor: pointer;">
-                        Verify Teams <i class="bi bi-caret-down-fill"></i>
+                        Verify DF <i class="bi bi-caret-down-fill"></i>
                     </span>                    
                 </div>
                 <div class="table-responsive">

@@ -61,7 +61,7 @@
       </li>  
       <!-- teams -->
       <li class="nav-item">
-        <a class="nav-link collapsed" href="{{ route('teams.index') }}">
+        <a class="nav-link collapsed" href="{{ route('dfcompositions.index') }}">
           <i class="bi bi-people"></i><span>DF Composition</span>
         </a>
       </li>
@@ -171,7 +171,7 @@
       </li>  
       <!-- teams -->
       <li class="nav-item">
-        <a class="nav-link collapsed" href="{{ route('teams.index') }}">
+        <a class="nav-link collapsed" href="{{ route('dfcompositions.index') }}">
           <i class="bi bi-people"></i><span>DF Composition</span>
         </a>
       </li>

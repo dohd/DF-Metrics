@@ -11,8 +11,8 @@ trait TeamAttribute
     public function getActionButtonsAttribute()
     {
         return $this->getButtonWrapperAttribute(null,
-            $this->getEditButtonAttribute('teams.edit', 'edit-team-label'),
-            $this->getDeleteButtonAttribute('teams.destroy', 'delete-team-label'),
+            $this->getEditButtonAttribute('dfcompositions.edit', 'edit-team-label'),
+            $this->getDeleteButtonAttribute('dfcompositions.destroy', 'delete-team-label'),
         );
     }
 

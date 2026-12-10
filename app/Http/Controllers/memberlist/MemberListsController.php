@@ -250,7 +250,8 @@ class MemberListsController extends Controller
     {
         // check if has verified members
         if ($memberlist->team && $memberlist->team->members()->whereHas('verify_members')->exists()) {
-            return errorHandler('Member list is attached to team: ' . $memberlist->team->name);
+            $name = @$memberlist->dfname->name;
+            return errorHandler($name . ' has verified members in DF composition!');
         }
 
         try {

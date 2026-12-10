@@ -85,8 +85,9 @@ class TeamController extends Controller
      * @param  int  $id
      * @return \Illuminate\Http\Response
      */
-    public function show(Team $team)
+    public function show($id)
     {
+        $team = Team::find($id);
         return view('teams.view', compact('team'));
     }
 
@@ -96,8 +97,9 @@ class TeamController extends Controller
      * @param  int  $id
      * @return \Illuminate\Http\Response
      */
-    public function edit(Team $team)
+    public function edit($id)
     {
+        $team = Team::find($id);
         return view('teams.edit', compact('team'));
     }
 
@@ -108,8 +110,10 @@ class TeamController extends Controller
      * @param  int  $id
      * @return \Illuminate\Http\Response
      */
-    public function update(Request $request, Team $team)
+    public function update(Request $request, $id)
     {
+        $team = Team::find($id);
+
         $request->validate([
             'name' => 'required',
             // member details
@@ -261,8 +265,10 @@ class TeamController extends Controller
      * @param  int  $id
      * @return \Illuminate\Http\Response
      */
-    public function destroy(Team $team)
+    public function destroy($id)
     {
+        $team = Team::find($id);
+
         // permit only chair to delete a team 
         // if (auth()->user()->user_type != 'chair') {
         //     return errorHandler("You don't have the rights to delete a team!");
